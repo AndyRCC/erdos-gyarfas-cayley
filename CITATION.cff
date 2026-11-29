@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Erdős–Gyárfás conjecture for Cayley graphs of solvable groups of derived length ≤ 3"
+authors:
+  - family-names: "Casafranca"
+    given-names: "Andy"
+version: "1.0.0"
+date-released: "2026-11-28"
+repository-code: "https://github.com/AndyRCC/erdos-gyarfas-cayley"
+license: "MIT"
+abstract: >-
+  Proofs that every Cayley graph Cay(G, S) of a group G with G''' = 1 (finite or
+  infinite), for every symmetric subset S of G minus the identity with |S| >= 3,
+  contains a simple cycle whose length is a power of 2, of length at most 256. For metabelian groups
+  the bound is 32 (16 when S contains three involutions or two inverse pairs), and
+  all three metabelian bounds are optimal. In derived length 3 the bound is 64
+  (optimal) when S contains two inverse pairs of elements of order at least 3, 128
+  for three involutions and 256 in the remaining case. The proofs reduce to regular
+  abelian coverings of small Cayley multigraphs and close the finite cases with proof
+  trees over lattices, stored as JSON certificates and checked by independently
+  written verifiers. Not peer reviewed. Code under MIT; text and data under CC BY 4.0.
+keywords:
+  - "Erdős–Gyárfás conjecture"
+  - "Cayley graphs"
+  - "power-of-two cycles"
+  - "solvable groups"
+  - "abelian coverings"
+  - "voltage graphs"
+  - "reproducibility"
