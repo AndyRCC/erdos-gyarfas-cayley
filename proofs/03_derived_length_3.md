@@ -49,7 +49,7 @@ More precisely, if $S' \subseteq S$ is the symmetric subset chosen by Lemma B:
 * §3 solves the case $\bar{S}' \cap K' \neq \emptyset$ (**Theorem A1-III** by hand without computational
   residues, and **Theorem A1-IT** with $A_4$ as its only residue, of 8 nodes).
 * §4 develops the **two-level architecture** (Level 1 $Q$-invariant, Level 2 $K$-invariant, and the ladder
-  window without wrap-around $W_{\mathrm{lad}}(9)$).
+  window without wrap-around $`W_{\mathrm{lad}}(9)`$).
 * §5 presents the exhaustive classification of quotients, the inventory of the 23 certificates and the
   instructions to reproduce them.
 * §6 discusses the bounds $(64, 128, 256)$, proves the lower bounds (R7 on $Q_3$) and collects remarks and
@@ -60,7 +60,7 @@ More precisely, if $S' \subseteq S$ is the symmetric subset chosen by Lemma B:
 ## 1. General reduction and lifting lemmas (I′ and U3)
 
 **Notation.** We follow the notation of `01_metabelian.md` §1: $\mathrm{Cay}(H, S)$ has vertex set $H$
-and edges $\lbrace g, gs \rbrace$ ($s \in S$); "cycle $C_L$" means a simple cycle of length $L \ge 3$, and "$2^k$-cycle"
+and edges $\lbrace g, gs \rbrace$ ($s \in S$); "cycle $C_L$" means a simple cycle of length $L \ge 3$, and "$`2^k`$-cycle"
 means $C_{2^k}$ with $k \ge 2$. In type IT we write $X := x^{-1}$ inside words over the alphabet $\lbrace x, X, t \rbrace$.
 In a $3$-regular graph there are no *figure-eights* (two cycles sharing one vertex would need degree $\ge 4$);
 the basic configurations are **handcuffs** (two disjoint cycles joined by a simple bridge of length $b \ge 1$)
@@ -114,7 +114,7 @@ Lemma I of `01_metabelian.md` §3, for m ≥ 1, to cycles of possibly different 
 $\alpha = \mathrm{vol}(C_1)$ and $\gamma = \mathrm{vol}(C_2)$ in $N$.
 1. If $\alpha = 0$ or $\gamma = 0$, the corresponding cycle lifts to a simple cycle of length $\ell_1$ or
    $\ell_2$.
-2. If $\alpha = \pm \gamma \neq 0$, the walk $C_1 B C_2^{\mp 1} B^{-1}$ (from $(v_1, 0)$) has length
+2. If $\alpha = \pm \gamma \neq 0$, the walk $C_1 B C_2^{\mp 1} B^{-1}$ (from $`(v_1, 0)`$) has length
    $\ell_1 + \ell_2 + 2b = 2^s$ and voltage $0$. Its two lifts of $B$ start at the fibers $0$ and $\alpha$
    (distinct), while $C_1$ and $C_2$ are traversed once each, so it is simple.
 3. If $\alpha, \gamma \neq 0$ and $\alpha \neq \pm \gamma$, the commutator
@@ -135,13 +135,13 @@ classes, so every simple bridge between two distinct $Q_j$ has **odd** length, w
 $\ell_1 = \ell_2 = 4$ requires $b$ to be even. Thus $K_\infty$ has no handcuffs of any length. The next lemma
 closes every window of three consecutive squares of the necklace with bound $\le 16$.
 
-**Lemma U3 (window of three squares).** *Let $U_3$ be the simple graph with $12$ vertices $(j, p)$
-($j \in \lbrace 0, 1, 2 \rbrace$, $p \in \lbrace 0, 1, 2, 3 \rbrace$) and $16$ edges formed by:*
-* *three disjoint $4$-cycles $Q_j = (j,0)\text{--}(j,1)\text{--}(j,2)\text{--}(j,3)\text{--}(j,0)$ ($j = 0, 1, 2$);*
-* *four links $(0,0)\text{--}(1,1)$, $(0,2)\text{--}(1,3)$, $(1,0)\text{--}(2,1)$ and $(1,2)\text{--}(2,3)$.*
+**Lemma U3 (window of three squares).** Let $U_3$ be the simple graph with $12$ vertices $(j, p)$
+($j \in \lbrace 0, 1, 2 \rbrace$, $p \in \lbrace 0, 1, 2, 3 \rbrace$) and $16$ edges formed by:
+* three disjoint $4$-cycles $Q_j = (j,0)\text{--}(j,1)\text{--}(j,2)\text{--}(j,3)\text{--}(j,0)$ ($j = 0, 1, 2$);
+* four links $(0,0)\text{--}(1,1)$, $(0,2)\text{--}(1,3)$, $(1,0)\text{--}(2,1)$ and $(1,2)\text{--}(2,3)$.
 
-*Then **every** regular abelian covering (finite or infinite) $\Gamma \to U_3$ contains a simple cycle of length
-**$4$ or $16$**.*
+Then **every** regular abelian covering (finite or infinite) $\Gamma \to U_3$ contains a simple cycle of length
+**$4$ or $16$**.
 
 *Proof.* Choose as spanning tree $T$ of voltage $0$ the three paths $(j,0)\text{--}(j,1)\text{--}(j,2)\text{--}(j,3)$
 ($j = 0, 1, 2$) together with the two links $(0,0)\text{--}(1,1)$ and $(1,0)\text{--}(2,1)$. There remain
@@ -162,7 +162,7 @@ Suppose that $\Gamma$ contains no $C_4$ and no $C_{16}$.
      (voltage $-\alpha_1 - \gamma_0$). Similarly, $\alpha_1 + \gamma_0 \in \lbrace 0, \alpha_0 \rbrace$.
    * Combining both conditions with $\alpha_0, \alpha_1 \neq 0$: if $\gamma_0 = 0$, then $\alpha_1 = \alpha_0$;
      if $\gamma_0 = \alpha_0$, then $\alpha_1 = -\alpha_0$.
-3. By the same argument in $Q_1 \cup Q_2$ (between $(1,0)$ and $(1,2)$), necessarily
+3. By the same argument in $Q_1 \cup Q_2$ (between $(1,0)$ and $`(1,2)`$), necessarily
    $(\gamma_1, \alpha_2) \in \lbrace (0, \alpha_1), (\alpha_1, -\alpha_1) \rbrace$.
 4. Exactly $4$ configurations of $(\alpha_0, \alpha_1, \alpha_2, \gamma_0, \gamma_1) = \alpha_0 \cdot v$ remain,
    and for each of them we give an explicit closed walk of length $16$, without backtracking (also at the
@@ -191,11 +191,11 @@ $d = \infty$), without assuming finiteness or that the extension $1 \to N \to G_
 
 ### 2.1 Lemma D-III (collapse $\bar{a} = \bar{b} \neq \bar{c}$ in type III)
 
-**Lemma D-III.** *Let $G_1 = \langle a, b, c \rangle$ be generated by three distinct involutions $a, b, c$, and
+**Lemma D-III.** Let $G_1 = \langle a, b, c \rangle$ be generated by three distinct involutions $a, b, c$, and
 let $N \trianglelefteq G_1$ be an abelian normal subgroup with $\lbrace a, b, c \rbrace \cap N = \emptyset$. If
 $\bar{a} = \bar{b} \neq \bar{c}$ in $K = G_1 / N$ and $K = \langle \bar{a}, \bar{c} \rangle \cong D_d$ is
 non-abelian ($d \ge 3$ or $d = \infty$), then $\mathrm{Cay}(G_1, \lbrace a, b, c \rbrace)$ contains a **$C_4$ or a
-$C_{16}$**.*
+$C_{16}$**.
 
 *Proof.* Let $z := ab \in N \setminus \lbrace e \rbrace$ and $w := czc \in N \setminus \lbrace e \rbrace$. Since $a^2 = b^2 = c^2 = e$,
 we have $aza = bzb = z^{-1}$, $b = az = z^{-1}a$, $cwc = z$ and $zw = wz$ (because $N$ is abelian).
@@ -224,7 +224,7 @@ we have $aza = bzb = z^{-1}$, $b = az = z^{-1}a$, $cwc = z$ and $zw = wz$ (becau
    $\lbrace a, b, c \rbrace$ is evaluated through the projection from the universal group
    $\Gamma_\epsilon = \mathbb{Z} \rtimes D_\infty$ (with $D_\infty = \langle \bar{a}, \bar{c} \rangle$,
    $\bar{a}$ acting by $-1$ and $\bar{c}$ by $\epsilon$, taking $a = (0, \bar{a})$, $b = (-1, \bar{a})$ and
-   $c = (0, \bar{c})$).
+   $`c = (0, \bar{c})`$).
 
    If a word $W$ in $\lbrace a, b, c \rbrace$ closes in $\Gamma_\epsilon$ (or closes modulo $3$ when
    $\mathrm{ord}(z) = 3$) and its prefixes in $D_\infty$ visit at most $3$ consecutive powers of the
@@ -250,13 +250,13 @@ we have $aza = bzb = z^{-1}$, $b = az = z^{-1}a$, $cwc = z$ and $zw = wz$ (becau
 
 ### 2.2 Lemma D-IT (collapse $\bar{x}^2 = \bar{e}$ in type IT)
 
-**Lemma D-IT.** *Let $G_1 = \langle x, t \rangle$ with $\mathrm{ord}(x) \ge 3$ (finite or infinite) and
+**Lemma D-IT.** Let $G_1 = \langle x, t \rangle$ with $\mathrm{ord}(x) \ge 3$ (finite or infinite) and
 $t^2 = e$, and let $N \trianglelefteq G_1$ be an abelian normal subgroup with $\lbrace x, x^{-1}, t \rbrace \cap N = \emptyset$.
 Suppose that $z := x^2 \in N \setminus \lbrace e \rbrace$ and that $K = G_1 / N = \langle \bar{x}, \bar{t} \rangle \cong D_d$
-is non-abelian ($d \ge 3$ or $d = \infty$). Then:*
-* *either $G_1$ is **metabelian** ($G_1'' = \lbrace e \rbrace$, which is impossible when $N = G_1''$ and $K$ is
-  non-abelian, and in general gives a cycle of length $\le 32$ by `01_metabelian.md`);*
-* *or $\mathrm{Cay}(G_1, \lbrace x, x^{-1}, t \rbrace)$ contains a **$C_4$ or a $C_{16}$**.*
+is non-abelian ($d \ge 3$ or $d = \infty$). Then:
+* either $G_1$ is **metabelian** ($G_1'' = \lbrace e \rbrace$, which is impossible when $N = G_1''$ and $K$ is
+  non-abelian, and in general gives a cycle of length $\le 32$ by `01_metabelian.md`);
+* or $\mathrm{Cay}(G_1, \lbrace x, x^{-1}, t \rbrace)$ contains a **$C_4$ or a $C_{16}$**.
 
 *Proof.* Since $z = x^2 \in N$, we have $xzx^{-1} = z$ and $x^{-1} = z^{-1} x = x z^{-1}$. Let
 $w := tzt \in N \setminus \lbrace e \rbrace$; then $twt = z$ and $zw = wz$ because $N$ is abelian.
@@ -303,10 +303,10 @@ passing to the abelian quotient $Q = K / K'$, we solve here the case $S' \cap K'
 
 ### 3.1 Theorem A1-III (by hand, no computational residues, bound ≤ 32)
 
-**Lemma A1-III.** *Let $K = \langle a, b, c \rangle$ be a non-abelian metabelian group, finite or infinite,
+**Lemma A1-III.** Let $K = \langle a, b, c \rangle$ be a non-abelian metabelian group, finite or infinite,
 generated by three distinct involutions $a, b, c$. If $a \in K'$, then **$a \in Z(K)$** and
 **$K = \langle b, c \rangle \cong D_{2d}$** (of order $4d$) for some **finite even integer $d \ge 2$**, with
-$a = (bc)^d$. In particular, $\mathrm{Cay}(K, \lbrace a, b, c \rbrace) \cong M_{4d}$.*
+$a = (bc)^d$. In particular, $\mathrm{Cay}(K, \lbrace a, b, c \rbrace) \cong M_{4d}$.
 
 *Proof.* Let $A_0 := \langle\langle a \rangle\rangle_K \trianglelefteq K$ be the normal closure of $a$ in $K$.
 Since $a \in K'$ and $K'$ is abelian with $a^2 = e$, $A_0 \subseteq K'$ is an elementary abelian $2$-group (an
@@ -359,8 +359,8 @@ $\mathbb{F}_2$-vector space) on which $K'$ acts trivially by conjugation.
    edges $a$ join each vertex to its antipode at distance $2d$: this is exactly the Möbius ladder
    **$M_{4d}$**. ∎
 
-**Corollary A1-III.** *Under the hypotheses of §1.1(4) for type III, if $S' \cap K' \neq \emptyset$, then
-$\mathrm{Cay}(G_1, S')$ contains a simple cycle of length **$\le 32$**.*
+**Corollary A1-III.** Under the hypotheses of §1.1(4) for type III, if $S' \cap K' \neq \emptyset$, then
+$\mathrm{Cay}(G_1, S')$ contains a simple cycle of length **$\le 32$**.
 
 *Proof.* By Lemma A1-III, $\mathrm{Cay}(K, S') \cong M_{4d}$ with $d \ge 2$ even.
 * If $d = 2$, then $\mathrm{Cay}(K, S') \cong M_8$; the certificate `data/cert_Y_M8.json` of
@@ -375,9 +375,9 @@ non-central; only the 12 dihedral groups $D_{2d}$ with $d$ even appear.)*
 
 ### 3.2 Theorem A1-IT (bound ≤ 64, only residue $A_4$)
 
-**Theorem A1-IT.** *Under the hypotheses of §1.1(4) for type IT ($S' = \lbrace x, x^{-1}, t \rbrace$ in a non-abelian
+**Theorem A1-IT.** Under the hypotheses of §1.1(4) for type IT ($S' = \lbrace x, x^{-1}, t \rbrace$ in a non-abelian
 metabelian $K$, $\mathrm{ord}(x) \ge 3$, $t^2 = e$), if $S' \cap K' \neq \emptyset$, then
-$\mathrm{Cay}(G_1, S')$ contains a simple cycle of length **$\le 64$**.*
+$\mathrm{Cay}(G_1, S')$ contains a simple cycle of length **$\le 64$**.
 
 *Proof.* We distinguish which generator lies in $K'$.
 
