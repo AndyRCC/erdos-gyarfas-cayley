@@ -2,6 +2,8 @@
 
 **Andy Casafranca** · November 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641531.svg)](https://doi.org/10.5281/zenodo.24641531)
+
 **The conjecture (Erdős–Gyárfás, 1995; Erdős Problem #64):** every graph of minimum degree ≥ 3 contains a cycle
 whose length is a power of 2. It is still open. This repository proves it for every Cayley graph of a group
 with G‴ = 1 (solvable of derived length ≤ 3), finite or infinite, with an explicit bound on the cycle length.
@@ -85,7 +87,7 @@ data/            certificates (JSON): proof trees, two-level trees and windows
 ## How to cite
 
 Andy Casafranca (2026). *Erdős–Gyárfás conjecture for Cayley graphs of solvable groups of derived length ≤ 3*.
-https://github.com/AndyRCC/erdos-gyarfas-cayley
+Zenodo. https://doi.org/10.5281/zenodo.24641531
 
 The metadata are in [`CITATION.cff`](CITATION.cff).
 
