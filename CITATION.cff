@@ -4,7 +4,7 @@ title: "Erdős–Gyárfás conjecture for Cayley graphs of solvable groups of de
 authors:
   - family-names: "Casafranca"
     given-names: "Andy"
-version: "1.0.0"
+version: "1.0.1"
 doi: "10.5281/zenodo.24641531"
 date-released: "2026-11-29"
 repository-code: "https://github.com/AndyRCC/erdos-gyarfas-cayley"
