@@ -403,7 +403,7 @@ abelian). Moreover $(X + 1) \cdot t \neq 0$, because $xtx^{-1} = t$ would make $
   $(p, k)(q, l) = (p + X^k q, k + l)$. In $U$, the words
   $$C_1 = \texttt{XtxtXtxt}\; (\ell_1 = 8), \qquad B = \texttt{xxtXtxxx}\; (b = 8), \qquad C_2 = \texttt{xtXtxtXt}\; (\ell_2 = 8)$$
   (where $C_1$ starts at $(0, 0)$, $B$ goes from $(0, 0)$ to $(X + X^2, 4)$ and $C_2$ starts at
-  $(X + X^2, 4)$) close in $U$, and their $23$ vertices are distributed over the $7$ consecutive levels
+  $`(X + X^2, 4)`$) close in $U$, and their $23$ vertices are distributed over the $7$ consecutive levels
   $k \in \lbrace -1, 0, 1, 2, 3, 4, 5 \rbrace$ as follows:
 
   | Level $k$ | Positions $p \in \mathbb{F}_2[X^{\pm 1}]$ |
@@ -468,7 +468,7 @@ lattice $L_1 := \ker(\phi_1: H_1(Y; \mathbb{Z}) \to A) \subseteq \mathbb{Z}^{\be
    induces a linear automorphism $M_s \in \mathrm{GL}(\beta(Y), \mathbb{Z})$ that preserves $L_1$:
    $M_s(L_1) = L_1$.
 2. **Valid prunings.**
-   * *Simplicity ($F_{\mathrm{simple}}$):* no difference of parallel edges (a digon $s t^{-1}$ with $s \neq t$
+   * *Simplicity* ($F_{\mathrm{simple}}$): no difference of parallel edges (a digon $s t^{-1}$ with $s \neq t$
      having the same endpoint in $Q$) lies in $L_1$, because $|S'| = 3$ in $K$.
    * *Non-commutativity (commutators):* the set of commutator vectors
      ($\lbrace v_{[a,b]}, v_{[a,c]}, v_{[b,c]} \rbrace$ in type III; $\lbrace v_{[x,t]} \rbrace$ in type IT) cannot be entirely
@@ -531,7 +531,7 @@ To cover at once the infinite family of prisms $P_d$ ($d \ge 10$ and $d = \infty
   $[0, 9] \times \lbrace 0, 1 \rbrace$, with $28$ edges ($18$ horizontal edges $x/X$ and $10$ rungs $t$). Its first homology
   group $H_1(W_{\mathrm{lad}}(9); \mathbb{Z}) \cong \mathbb{Z}^9$ has as canonical basis the $9$ elementary
   squares $e_0, \dots, e_8$, where $e_j$ runs around the face between columns $j$ and $j + 1$ (the word
-  $[x, t] = x t X t$ starting at $(j, 0)$).
+  $[x, t] = x t X t$ starting at $`(j, 0)`$).
 * **Injective embedding (without wrap-around).**
   * In $P_d$ ($d \ge 10$ or $d = \infty$): the $10$ columns $0, \dots, 9 \pmod d$ are distinct, so
     $W_{\mathrm{lad}}(9) \hookrightarrow P_d$ is injective on vertices.
@@ -645,7 +645,7 @@ with $a, b, c \notin K'$, so it already falls under $Q_3$.)
     OK (plus $X_{16}$), **0 failures**.
 * **Navigation in actual groups (multiplying directly in $G_1$):** with `python tools/navigate_two_level_iii.py 64`
   and `python tools/navigate_two_level_it.py` (both need GAP), using $K$ from SmallGroups ($|K| \le 64$) and
-  $G_1 \le \mathbb{F}_p[K] \rtimes K$ ($p \in \lbrace 2, 3, 5 \rbrace$): **843 navigations** in DL3-III (the 4 quotients,
+  $`G_1 \le \mathbb{F}_p[K] \rtimes K`$ ($p \in \lbrace 2, 3, 5 \rbrace$): **843 navigations** in DL3-III (the 4 quotients,
   $S_3$ equivalences, $K_{3,3}$ and Level 2) and **666 navigations** in DL3-IT (including 18 through
   $W_{\mathrm{lad}}(9)$ in $P_{16}$): **1 509/1 509 OK, 0 failures**.
 * **Commands to reproduce:**
